@@ -1,0 +1,27 @@
+Vendor API Endpoints
+
+1️⃣ POST /api/vendors
+Purpose: Create a vendor
+Required fields:
+{
+  "orgName": "ABC Electronics",
+  "email": "sales@abc.com"
+}
+Optional:
+"phone", "website", "category"
+Response:
+{ "id": "vendor01", "orgName": "ABC Electronics" }
+
+2️⃣ GET /api/vendors
+Purpose: List all vendors
+
+3️⃣ GET /api/vendors/:id
+Purpose: Fetch one vendor
+
+4️⃣ PUT /api/vendors/:id
+Purpose: Update vendor
+Body:
+{ "phone": "+91 90000 00000" }
+
+5️⃣ DELETE /api/vendors/:id
+Purpose: Delete vendor

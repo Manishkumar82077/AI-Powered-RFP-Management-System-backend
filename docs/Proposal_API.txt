@@ -1,0 +1,36 @@
+Proposal API Endpoints
+
+1️⃣ GET /api/rfps/:id/proposals
+Purpose: Fetch proposals for proposal comparison UI
+Response:
+[
+  {
+    "vendorId": "v1",
+    "totalPrice": 48000,
+    "deliveryDays": 25,
+    "aiScore": 8.5
+  }
+]
+
+2️⃣ GET /api/proposals/:id
+Purpose: Fetch proposal line items & meta
+Response:
+{
+  "vendorId": "v1",
+  "lineItems": [
+    { "vendorProductName": "HP Probook", "unitPrice": 1000 }
+  ]
+}
+
+3️⃣ POST /api/proposals/:id/score
+Purpose: Re-run AI scoring manually
+Response:
+{ "aiScore": 8.7 }
+
+4️⃣ POST /api/rfps/:id/recommend
+Purpose: AI recommendation between proposals
+Response:
+{
+  "recommendedVendor": "Tech World",
+  "reason": "Better delivery time & specs"
+}

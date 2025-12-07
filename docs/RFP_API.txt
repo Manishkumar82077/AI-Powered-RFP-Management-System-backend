@@ -1,0 +1,53 @@
+RFP API Endpoints
+
+1️⃣ POST /api/rfps/ai-create
+Purpose: Convert chat text → structured RFP (AI)
+Request Body:
+{
+  "message": "We need 20 laptops..."
+}
+Response:
+{
+  "id": "rfp_01",
+  "title": "Office IT Setup",
+  "lineItems": [...],
+  "status": "draft"
+}
+
+2️⃣ GET /api/rfps
+Purpose: Fetch list of all RFPs
+Response:
+[
+  { "id": "rfp_01", "title": "Office IT Setup", "status": "sent" }
+]
+
+3️⃣ GET /api/rfps/:id
+Purpose: Fetch one RFP with line items
+Response:
+{
+  "id": "rfp_01",
+  "title": "Office IT Setup",
+  "lineItems": [...]
+}
+
+4️⃣ PUT /api/rfps/:id
+Purpose: Update existing RFP
+Body example:
+{
+  "title": "Updated RFP Title",
+  "budget": 50000
+}
+
+5️⃣ POST /api/rfps/:id/vendors
+Purpose: Add vendors to RFP (for sending email)
+Body:
+{
+  "vendorIds": ["vendor01", "vendor02"]
+}
+
+6️⃣ POST /api/rfps/:id/send-email
+Purpose: Send RFP to selected vendors
+Response:
+{
+  "message": "Emails sent to 2 vendors"
+}

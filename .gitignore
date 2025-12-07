@@ -1,0 +1,57 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dist / Build files
+# dist/
+build/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# ts-node cache
+.ts-node/
+
+# Coverage
+coverage/
+
+# Cache
+.cache/
+
+# Environment files
+.env.development
+.env.production
+.env.test
+
+# Pnpm files
+pnpm-lock.yaml
+
+# IDE configs
+.idea/
+*.swp

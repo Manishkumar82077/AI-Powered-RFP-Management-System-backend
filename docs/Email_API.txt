@@ -1,0 +1,29 @@
+Email API Endpoints
+
+1️⃣ POST /api/email/inbound
+Purpose: Save vendor reply email + parse with AI
+(Triggered by email webhook)
+Body example:
+{
+  "vendorEmail": "sales@abc.com",
+  "subject": "RFP Response",
+  "body": "We offer HP laptops for ₹48000..."
+}
+Response:
+{
+  "proposalId": "prop_01",
+  "parsed": true
+}
+
+2️⃣ POST /api/email/parse
+Purpose: Test AI parsing manually (debug endpoint)
+Body:
+{
+  "emailText": "We can supply..."
+}
+Response:
+{
+  "lineItems": [...],
+  "totalPrice": 45000,
+  "deliveryDays": 25
+}
